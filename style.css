@@ -1,0 +1,192 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 30px;
+  background: #f2f2f8;
+}
+
+.khung-chinh {
+  max-width: 1200px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  border: 4px solid #6b5bd6;
+}
+
+h1 {
+  text-align: center;
+  color: #555;
+}
+
+.thong-ke {
+  background: #6b5bd6;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.thanh-cong-cu {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.thanh-cong-cu input,
+.thanh-cong-cu select {
+  padding: 9px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.thanh-cong-cu input {
+  flex: 1;
+}
+
+.thanh-cong-cu button,
+#btnThem {
+  border: none;
+  color: white;
+  padding: 9px 15px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#btnResetBoLoc {
+  background: #777;
+}
+
+#btnThem {
+  background: #28a745;
+  margin-bottom: 15px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background: #6b5bd6;
+  color: white;
+  padding: 10px;
+}
+
+td {
+  text-align: center;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+td button {
+  border: none;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin: 2px;
+}
+
+td button:first-child {
+  background: #007bff;
+}
+
+td button:last-child {
+  background: #dc3545;
+}
+
+/* POPUP */
+.form-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 999;
+
+  padding-top: 30px;
+  overflow-y: auto;
+}
+
+.form-box {
+  background: white;
+  width: 560px;
+  max-width: 90%;
+  margin: auto;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+.form-box h2 {
+  text-align: center;
+  color: #555;
+  margin-top: 0;
+}
+
+.form-box label {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.form-box input,
+.form-box select,
+.form-box textarea {
+  width: 100%;
+  padding: 9px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.radio-group {
+  display: flex;
+  gap: 20px;
+}
+
+.radio-group label,
+.checkbox-label {
+  font-weight: normal;
+}
+
+.radio-group input,
+.checkbox-label input {
+  width: auto;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+#btnLuu,
+#btnHuy {
+  flex: 1;
+  border: none;
+  color: white;
+  padding: 10px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#btnLuu {
+  background: #28a745;
+}
+
+#btnHuy {
+  background: #dc3545;
+}
